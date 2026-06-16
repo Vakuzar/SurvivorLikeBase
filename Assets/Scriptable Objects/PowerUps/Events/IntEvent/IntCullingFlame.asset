@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 96888dd7177586c409d1fefdfd3583b5, type: 3}
+  m_Name: IntCullingFlame
+  m_EditorClassIdentifier: 
+  powerUpName: Culling Flame
+  description: "culling flame\nYour attacks execute enemies at or below *% health, finishing weakened targets instantly."
+  icon: {fileID: -1133219479, guid: f30995717cc2b0b41a65b942570af09f, type: 3}
+  powerUpProperties: 
+  discovered: 1
+  currentLevel: 0
+  maxLevelReached: 0
+  isAbility: 1
+  associatedAchievement: {fileID: 11400000, guid: 83004eca503468b4ea49192cd80bcc9a, type: 2}
+  powerUpValuesbyLevel: 0300000005000000070000000c0000000e00000015000000
+  powerUpExecutedEvent: {fileID: 11400000, guid: 01fccdc4f0bd3c64e8b3452237939896, type: 2}

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4acd9ac098b53646bf2d62ed0d6b381, type: 3}
+  m_Name: Defend the Power Stations
+  m_EditorClassIdentifier: Assembly-CSharp::Mission
+  isActive: 1
+  missionName: Defend the Power Stations
+  missionDescription: Defend the Power Stations until they are powered up
+  timeLimit: 120
+  timeLeft: 98.38684
+  icon: {fileID: -487140674, guid: 660fb3859d1bc6747971f8a7221ca155, type: 3}
+  useNegativePoints: 1
+  points: 0
+  pointsNeededToComplete: -3
+  missionActivateEvent: {fileID: 11400000, guid: d9b3d2fee0c45364c929ae13022c3086, type: 2}
+  missionFailEvent: {fileID: 11400000, guid: 809656727aeab384dad542af9e17d8a9, type: 2}

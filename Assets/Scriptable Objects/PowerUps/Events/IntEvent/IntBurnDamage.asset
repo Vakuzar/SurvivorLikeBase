@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 96888dd7177586c409d1fefdfd3583b5, type: 3}
+  m_Name: IntBurnDamage
+  m_EditorClassIdentifier: 
+  powerUpName: Burn Damage
+  description: "burn damage\nYour flame can ignite enemies. Burning targets take * damage each second for a short duration."
+  icon: {fileID: 1424091325, guid: 0458d7ddf1f6a4b4e8637fd784ce413f, type: 3}
+  powerUpProperties: 
+  discovered: 0
+  currentLevel: 0
+  maxLevelReached: 0
+  isAbility: 1
+  associatedAchievement: {fileID: 11400000, guid: da1b6108633bdba43865754def79cf1b, type: 2}
+  powerUpValuesbyLevel: 0a000000140000001e0000002800000032000000
+  powerUpExecutedEvent: {fileID: 11400000, guid: a10f7f116e447c942a9e858b063a55f7, type: 2}

@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 089da51e146421944850d8a50de86b28, type: 3}
+  m_Name: Total Attack Power
+  m_EditorClassIdentifier: 
+  playerStat: {fileID: 11400000, guid: 43cabbd5fd818ab408bd08c9c846e80a, type: 2}
+  upgradeStat: {fileID: 11400000, guid: 7cdca18116ca23241af66da80af5bb61, type: 2}
+  powerUpStat: {fileID: 11400000, guid: 1237a163382c1db408799775c909f959, type: 2}
+  selectedEmblem: {fileID: 11400000, guid: d3a6c56451f039c4082cba2bbf752936, type: 2}
+  relevantEmblems:
+  - {fileID: 11400000, guid: dfbcff70239ebe7498f8d94ad57c8b7e, type: 2}
+  - {fileID: 11400000, guid: 2fb4d409ce8043044832d5177f9f5227, type: 2}
+  - {fileID: 11400000, guid: 67459cdc09c50ea4d99102d52b8d09c2, type: 2}
+  - {fileID: 11400000, guid: 169cf4b25ce8bcc47b0c4c54a445a40e, type: 2}

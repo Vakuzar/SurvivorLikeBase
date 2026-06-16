@@ -1,0 +1,129 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4983598299633475390
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7344019195725479851}
+  - component: {fileID: 6312366879917813977}
+  - component: {fileID: 2139782847507303827}
+  m_Layer: 0
+  m_Name: Save Manager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7344019195725479851
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4983598299633475390}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6312366879917813977
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4983598299633475390}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6eadd9792e571ed4f8f84b9674863b33, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  selectedProfileIndex: 0
+  profileCount: 3
+  intVariables:
+  - {fileID: 11400000, guid: a95caed9ab2d57642ad206624465c21b, type: 2}
+  - {fileID: 11400000, guid: 72d52e305aaf50c4b99bbd5cca88c5f4, type: 2}
+  - {fileID: 11400000, guid: de97ab0163f581e449488345ed81b472, type: 2}
+  - {fileID: 11400000, guid: af105dc9bd0ee1345b0a41bf2bffa246, type: 2}
+  floatVariables: []
+  boolVariables: []
+  stringVariables: []
+  powerUps:
+  - {fileID: 11400000, guid: 5176638196064cc4298fdbdf92b3d577, type: 2}
+  - {fileID: 11400000, guid: 96088d09963243e47a1842459d5adb36, type: 2}
+  - {fileID: 11400000, guid: adecd60cc8e17484587ba8132c8e94df, type: 2}
+  - {fileID: 11400000, guid: a85bbde8f1f7ffa498fb2830365107ee, type: 2}
+  - {fileID: 11400000, guid: 1237a163382c1db408799775c909f959, type: 2}
+  - {fileID: 11400000, guid: 0fa95a78077871d4a8eccff6691c90b2, type: 2}
+  - {fileID: 11400000, guid: 99579fcc99a5a194080d9937f1cb37ae, type: 2}
+  - {fileID: 11400000, guid: 6687e3168368e7e4aac73736280e3050, type: 2}
+  - {fileID: 11400000, guid: e59039c3b229f2b4a8afd5ab28307110, type: 2}
+  - {fileID: 11400000, guid: c8e5b1f2a9734a6cb0d2e4f5198a7c63, type: 2}
+  - {fileID: 11400000, guid: d1d59948bed6d49438919d8a022c1796, type: 2}
+  - {fileID: 11400000, guid: 8d2cf4f18c624791bf6e09b090d84dc3, type: 2}
+  - {fileID: 11400000, guid: b6f0b28e2ea44f1c9e2a7c7a8ab57f40, type: 2}
+  - {fileID: 11400000, guid: 03cefa1598353f144863d435b8345006, type: 2}
+  - {fileID: 11400000, guid: f393b3897bb88684cb47de1b7576813c, type: 2}
+  - {fileID: 11400000, guid: f9901277e32c3c64a8e46eae70d59da7, type: 2}
+  - {fileID: 11400000, guid: 20d76a145f233a74f9f12b79d618fab0, type: 2}
+  - {fileID: 11400000, guid: 3c7049247dc28db42bbf097be3f2793d, type: 2}
+  - {fileID: 11400000, guid: 698e2f3644e5ee04fa34d180182a8495, type: 2}
+  - {fileID: 11400000, guid: bd65fd7ca00467f418c580a63a1bd49d, type: 2}
+  - {fileID: 11400000, guid: bd32e3403e58cb44184f5cdfa4eaefdb, type: 2}
+  upgradesContainer:
+  - {fileID: 11400000, guid: 11a44d3fa9ebe684b86df837677cd506, type: 2}
+  - {fileID: 11400000, guid: 499ef41bcb8f32641a22cf82df9b231d, type: 2}
+  - {fileID: 11400000, guid: 7cdca18116ca23241af66da80af5bb61, type: 2}
+  - {fileID: 11400000, guid: 758de50ac9b8928418a8bbdbe3626920, type: 2}
+  - {fileID: 11400000, guid: 6b0b7711b802e38459a967c45bc32c29, type: 2}
+  - {fileID: 11400000, guid: 9c91df12273588246a9d4e376792486d, type: 2}
+  - {fileID: 11400000, guid: dd0820636d74aa44f9b8fcfb18cda8db, type: 2}
+  - {fileID: 11400000, guid: 13f4d2f751b274148b6a5b037e745613, type: 2}
+  - {fileID: 11400000, guid: 06e862c26a84a1b44bbea5a2e5545bc0, type: 2}
+  - {fileID: 11400000, guid: a4d2e3f69d744c7a8b6f0d1e2c3b4a95, type: 2}
+  vehicleContainers:
+  - {fileID: 11400000, guid: bc29117dacc4156418274533123680ef, type: 2}
+  - {fileID: 11400000, guid: 5861af33f20bdd64e86e3fad17d8519f, type: 2}
+  - {fileID: 11400000, guid: caf39f5b9864f6a4baf35d4f7e5b177a, type: 2}
+  - {fileID: 11400000, guid: c561c2d17ed5da14e82c211948ed37c7, type: 2}
+  - {fileID: 11400000, guid: dab82c426826c3841844b837e57f9a3d, type: 2}
+  - {fileID: 11400000, guid: e4dd8a4b4998f3f41a0f70102499dc00, type: 2}
+  - {fileID: 11400000, guid: ac07a1cf6fdba724a8e9ace7d544ff08, type: 2}
+  - {fileID: 11400000, guid: 0f58f5ccf5c592e42927e9177d328300, type: 2}
+  - {fileID: 11400000, guid: eb849e0677dd42d41a57886aa8927473, type: 2}
+  achievements: []
+--- !u!114 &2139782847507303827
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4983598299633475390}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca2ae59daf47d454fb73f00f99272b60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameEventListener
+  gameEvent: {fileID: 11400000, guid: 1ae55d6370bdb1947b241127717f2062, type: 2}
+  response:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 6312366879917813977}
+        m_TargetAssemblyTypeName: SaveManager, Assembly-CSharp
+        m_MethodName: SaveGame
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2

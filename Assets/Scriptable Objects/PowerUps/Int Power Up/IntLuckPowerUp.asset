@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9816bf3fcab03a8408bc5e9493e0eec7, type: 3}
+  m_Name: IntLuckPowerUp
+  m_EditorClassIdentifier: 
+  powerUpName: Luck
+  description: "luck\nAdds * for this run, improving reward and pickup chances whenever the game rolls for drops."
+  icon: {fileID: 1594375845, guid: c3c491bd96a391044b14a6053df89584, type: 3}
+  powerUpProperties: 'Ignores: Speed, Duration'
+  discovered: 1
+  currentLevel: 0
+  maxLevelReached: 0
+  isAbility: 0
+  associatedAchievement: {fileID: 11400000, guid: f80d47c9f273b4f4fb492a9644cdaadb, type: 2}
+  powerUpValuesbyLevel: 01000000020000000300000005000000080000000d0000001500000022000000

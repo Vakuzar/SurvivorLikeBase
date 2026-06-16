@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &4071381860316358783
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 964527879752461579, guid: b8e1bd5e9f1959e44b8a144c604ecbdb, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.size
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 964527879752461579, guid: b8e1bd5e9f1959e44b8a144c604ecbdb, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[6].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 964527879752461579, guid: b8e1bd5e9f1959e44b8a144c604ecbdb, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[6].m_Target
+      value: 
+      objectReference: {fileID: 5586376908026812259}
+    - target: {fileID: 964527879752461579, guid: b8e1bd5e9f1959e44b8a144c604ecbdb, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[6].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 964527879752461579, guid: b8e1bd5e9f1959e44b8a144c604ecbdb, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[6].m_MethodName
+      value: CallEvent
+      objectReference: {fileID: 0}
+    - target: {fileID: 964527879752461579, guid: b8e1bd5e9f1959e44b8a144c604ecbdb, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[6].m_TargetAssemblyTypeName
+      value: GameEventCaller, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 964527879752461579, guid: b8e1bd5e9f1959e44b8a144c604ecbdb, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[6].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 1135764017325542898, guid: b8e1bd5e9f1959e44b8a144c604ecbdb, type: 3}
+      propertyPath: m_Name
+      value: Final Boss
+      objectReference: {fileID: 0}
+    - target: {fileID: 2686384292163832455, guid: b8e1bd5e9f1959e44b8a144c604ecbdb, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2686384292163832455, guid: b8e1bd5e9f1959e44b8a144c604ecbdb, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2686384292163832455, guid: b8e1bd5e9f1959e44b8a144c604ecbdb, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2686384292163832455, guid: b8e1bd5e9f1959e44b8a144c604ecbdb, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2686384292163832455, guid: b8e1bd5e9f1959e44b8a144c604ecbdb, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2686384292163832455, guid: b8e1bd5e9f1959e44b8a144c604ecbdb, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2686384292163832455, guid: b8e1bd5e9f1959e44b8a144c604ecbdb, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2686384292163832455, guid: b8e1bd5e9f1959e44b8a144c604ecbdb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2686384292163832455, guid: b8e1bd5e9f1959e44b8a144c604ecbdb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2686384292163832455, guid: b8e1bd5e9f1959e44b8a144c604ecbdb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1135764017325542898, guid: b8e1bd5e9f1959e44b8a144c604ecbdb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5586376908026812259}
+  m_SourcePrefab: {fileID: 100100000, guid: b8e1bd5e9f1959e44b8a144c604ecbdb, type: 3}
+--- !u!1 &3982166546498463117 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1135764017325542898, guid: b8e1bd5e9f1959e44b8a144c604ecbdb, type: 3}
+  m_PrefabInstance: {fileID: 4071381860316358783}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &5586376908026812259
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3982166546498463117}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8f031cb9e21a27418b6c77602632b34, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameEventCaller
+  callOnStart: 0
+  gameEvent: {fileID: 11400000, guid: 8ea314bf762d01f499f05dca35de19cf, type: 2}

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 74c831353f09eb8499891586b53ee8c9, type: 3}
+  m_Name: Settings 5
+  m_EditorClassIdentifier: 
+  perceptionRadius: 26
+  avoidanceRadius: 15
+  cohesionWeight: 0.75
+  alignmentWeight: 0.85
+  separationWeight: 1.8
+  maxSpeed: 98
+  maxSteerForce: 54
+  wanderStrength: 0.65
+  maxHeight: 740
+  heightPullStrength: 0.4
+  constantCenterPullStrength: 0.02
+  maxCloseCount: 10

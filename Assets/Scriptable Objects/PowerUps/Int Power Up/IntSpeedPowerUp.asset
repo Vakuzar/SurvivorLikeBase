@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9816bf3fcab03a8408bc5e9493e0eec7, type: 3}
+  m_Name: IntSpeedPowerUp
+  m_EditorClassIdentifier: 
+  powerUpName: Speed
+  description: "speed\nAdds * top speed for this run, making escapes, chase-downs, and map traversal faster."
+  icon: {fileID: 398742578, guid: c3c491bd96a391044b14a6053df89584, type: 3}
+  powerUpProperties: 'Ignores: Speed, Duration'
+  discovered: 1
+  currentLevel: 0
+  maxLevelReached: 0
+  isAbility: 0
+  associatedAchievement: {fileID: 11400000, guid: cf7c97c41806e2e41a3b9d17b32e11f3, type: 2}
+  powerUpValuesbyLevel: 0a000000140000001e00000028000000320000003c0000004600000050000000

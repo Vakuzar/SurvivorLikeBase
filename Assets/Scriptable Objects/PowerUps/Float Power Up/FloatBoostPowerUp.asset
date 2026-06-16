@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae0bc9d9064adc04d9d35753f22f41ad, type: 3}
+  m_Name: FloatBoostPowerUp
+  m_EditorClassIdentifier: 
+  powerUpName: Boost
+  description: "boost strength\nAdds * for this run, making each stamina burst stronger for escapes, repositioning, and attack passes."
+  icon: {fileID: 849189374, guid: 622eae3a1a56e4d4c84719b856ecbda8, type: 3}
+  powerUpProperties: 
+  discovered: 0
+  currentLevel: 0
+  maxLevelReached: 0
+  isAbility: 0
+  associatedAchievement: {fileID: 11400000, guid: 36aeeb32ed04722478c6b0a9f61f15a6, type: 2}
+  powerUpValuesbyLevel:
+  - 0.1
+  - 0.2
+  - 0.3
+  - 0.4

@@ -1,0 +1,100 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &5727350454870305089
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: b9bd3f0ab224dac41898e2865033f3eb, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1.2306
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b9bd3f0ab224dac41898e2865033f3eb, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 481
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b9bd3f0ab224dac41898e2865033f3eb, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b9bd3f0ab224dac41898e2865033f3eb, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b9bd3f0ab224dac41898e2865033f3eb, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.000000021855694
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b9bd3f0ab224dac41898e2865033f3eb, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b9bd3f0ab224dac41898e2865033f3eb, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b9bd3f0ab224dac41898e2865033f3eb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b9bd3f0ab224dac41898e2865033f3eb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b9bd3f0ab224dac41898e2865033f3eb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: b9bd3f0ab224dac41898e2865033f3eb, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e4a606d16aa8ad64683d563ce9fbb68c, type: 2}
+    - target: {fileID: 919132149155446097, guid: b9bd3f0ab224dac41898e2865033f3eb, type: 3}
+      propertyPath: m_Name
+      value: Bug 9 Red Composed
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: b9bd3f0ab224dac41898e2865033f3eb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5741450124151995373}
+  m_SourcePrefab: {fileID: 100100000, guid: b9bd3f0ab224dac41898e2865033f3eb, type: 3}
+--- !u!1 &4880436575554130960 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: b9bd3f0ab224dac41898e2865033f3eb, type: 3}
+  m_PrefabInstance: {fileID: 5727350454870305089}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &5741450124151995373
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4880436575554130960}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 77004c6fdc1a5ff4c9c309d8f37e3f41, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  health: 1190
+  damage: 26
+  speed: 100
+  attackRange: 63
+  experiencePoints: 7
+  enemyMeshRenderer: {fileID: 6393483390566659525}
+  enemyMeshFilter: {fileID: 9177984252393095439}
+--- !u!23 &6393483390566659525 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: -7511558181221131132, guid: b9bd3f0ab224dac41898e2865033f3eb, type: 3}
+  m_PrefabInstance: {fileID: 5727350454870305089}
+  m_PrefabAsset: {fileID: 0}
+--- !u!33 &9177984252393095439 stripped
+MeshFilter:
+  m_CorrespondingSourceObject: {fileID: -5754084199372789682, guid: b9bd3f0ab224dac41898e2865033f3eb, type: 3}
+  m_PrefabInstance: {fileID: 5727350454870305089}
+  m_PrefabAsset: {fileID: 0}

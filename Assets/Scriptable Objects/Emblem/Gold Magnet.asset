@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 650d851de39848145839bc3df2d2bf9c, type: 3}
+  m_Name: Gold Magnet
+  m_EditorClassIdentifier: Assembly-CSharp::Emblem
+  emblemImage: {fileID: 1469035149, guid: f5deb14f2556f2f45a1b246ace02f0b8, type: 3}
+  isEquipped: 0
+  emblemName: Gold Magnet
+  emblemDescription: Boosts total Magnet Range by 15%.
+  isDiscovered: 0
+  unlockAchievement: {fileID: 11400000, guid: f2f11fb40c6afe242bd8bf3ad08e1864, type: 2}
+  value: 15

@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98bba7d3e27ea0f47a73b968cb41bb8a, type: 3}
+  m_Name: VehicleContainer 2 Felix & Silix
+  m_EditorClassIdentifier: 
+  itemImage: {fileID: 21300000, guid: 244f12c12ff1438468f957cf63d218cb, type: 3}
+  itemName: Felix & Silex
+  itemElement: 0
+  itemDescription: a Dragon
+  itemProperties: +10 Speed
+  discovered: 0
+  unlockAchievement: {fileID: 11400000, guid: 52c47b5e7a0ee3141becadd058f61c3e, type: 2}
+  itemPrice: 300
+  isOwned: 0
+  startingPowerUp: {fileID: 11400000, guid: e59039c3b229f2b4a8afd5ab28307110, type: 2}
+  avatarPrefab: {fileID: 5567127432519561665, guid: 3941dcdcf2ad41b4fa1de008700b9499, type: 3}
+  avatarSpeed: 70
+  avatarAcceleration: 7
+  avatarHandling: 35
+  avatarHealth: 100
+  avatarAttackPower: 14
+  avatarMagnetRange: 30
+  abilityStocks: 0
+  abilityIcon: {fileID: 0}
+  replenishStockTime: 0
+  abilityReloadTime: 0

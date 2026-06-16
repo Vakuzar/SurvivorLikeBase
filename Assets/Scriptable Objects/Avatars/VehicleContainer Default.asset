@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98bba7d3e27ea0f47a73b968cb41bb8a, type: 3}
+  m_Name: VehicleContainer Default
+  m_EditorClassIdentifier: 
+  itemImage: {fileID: 21300000, guid: 0068e4ca93e839c4184a107b1bd62f35, type: 3}
+  itemName: Default ship
+  itemDescription: 
+  itemProperties: 
+  discovered: 0
+  itemPrice: 300
+  isOwned: 0
+  startingPowerUp: {fileID: 0}
+  avatarPrefab: {fileID: 2473810245738692485, guid: 9d8a3e7e870de0e45a53775ffb71a120, type: 3}
+  avatarSpeed: 70
+  avatarAcceleration: 10
+  avatarHandling: 35
+  avatarHealth: 100
+  avatarAttackPower: 100
+  avatarMagnetRange: 30

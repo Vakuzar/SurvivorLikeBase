@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e67245b76b5240c485d5311a6680c371, type: 3}
+  m_Name: Platinum Cluster Preset
+  m_EditorClassIdentifier: 
+  tier: 3
+  material: {fileID: 2100000, guid: a13c9b99a87c41cb95d18258cdf1a62f, type: 2}
+  baseColor: {r: 0.82, g: 0.9, b: 1, a: 1}
+  maxEmissionColor: {r: 4.2, g: 8.2, b: 12, a: 1}
+  maxHealth: 2000
+  visualScale: 1.25
+  expChunkCount: 16
+  spawnWeight: 1
+  experienceReward: {fileID: 11400000, guid: b110a48d7c0549108e151c67e13e0f1e, type: 2}

@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4acd9ac098b53646bf2d62ed0d6b381, type: 3}
+  m_Name: Drop Off Scout
+  m_EditorClassIdentifier: Assembly-CSharp::Mission
+  missionName: Drop off the Scout
+  missionDescription: Drop off the scout back at the flying fortress
+  timeLimit: 60
+  timeLeft: 0
+  icon: {fileID: 1699849981, guid: 622eae3a1a56e4d4c84719b856ecbda8, type: 3}
+  missionActivateEvent: {fileID: 0}

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 96888dd7177586c409d1fefdfd3583b5, type: 3}
+  m_Name: IntOverheat Death
+  m_EditorClassIdentifier: 
+  powerUpName: Overheat Death
+  description: "overheat death\nEnemies you defeat explode for * damage in a small radius, chaining damage into nearby enemies."
+  icon: {fileID: 968062594, guid: f30995717cc2b0b41a65b942570af09f, type: 3}
+  powerUpProperties: 
+  discovered: 0
+  currentLevel: 0
+  maxLevelReached: 0
+  isAbility: 1
+  associatedAchievement: {fileID: 11400000, guid: 65f66d52491148c4e918b17c4e024a33, type: 2}
+  powerUpValuesbyLevel: 0a000000140000001e0000002800000032000000
+  powerUpExecutedEvent: {fileID: 11400000, guid: 8a83714c382666b4f99e1c6ba008bc13, type: 2}

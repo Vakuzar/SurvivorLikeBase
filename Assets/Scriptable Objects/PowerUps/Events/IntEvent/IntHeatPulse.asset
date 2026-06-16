@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 96888dd7177586c409d1fefdfd3583b5, type: 3}
+  m_Name: IntHeatPulse
+  m_EditorClassIdentifier: 
+  powerUpName: Heat Pulse
+  description: "heat pulse\nEmit a damaging pulse every 3.5 seconds, dealing * damage to nearby enemies that get too close."
+  icon: {fileID: -1410116817, guid: 622eae3a1a56e4d4c84719b856ecbda8, type: 3}
+  powerUpProperties: 
+  discovered: 0
+  currentLevel: 0
+  maxLevelReached: 0
+  isAbility: 1
+  associatedAchievement: {fileID: 11400000, guid: 671ece1ec7070b34f81bef678c922ff1, type: 2}
+  powerUpValuesbyLevel: 320000003c00000046000000500000005a000000
+  powerUpExecutedEvent: {fileID: 11400000, guid: b1cebffa631b2fd4286cfe8cfdc77927, type: 2}

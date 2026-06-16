@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 96888dd7177586c409d1fefdfd3583b5, type: 3}
+  m_Name: Frostbite Damage
+  m_EditorClassIdentifier: 
+  powerUpName: Frostbite Damage
+  description: "frostbite damage\nFrost attacks frostbite enemies. Frostbitten targets move *% slower for a short duration."
+  icon: {fileID: 170972536, guid: 490850fc00c759f47a3a5211379a32ee, type: 3}
+  powerUpProperties: 
+  discovered: 0
+  currentLevel: 0
+  maxLevelReached: 0
+  isAbility: 1
+  associatedAchievement: {fileID: 0}
+  powerUpValuesbyLevel: 1e0000002d0000003c0000004b0000005f000000
+  powerUpExecutedEvent: {fileID: 11400000, guid: fa7de1c1e7594a108b3d75cf3de5b3a1, type: 2}
+  activeVariable: {fileID: 11400000, guid: 2f8f8fbb536f43a2a7c6d0b1a8b6e93c, type: 2}

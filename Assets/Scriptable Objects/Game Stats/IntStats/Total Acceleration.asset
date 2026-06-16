@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 089da51e146421944850d8a50de86b28, type: 3}
+  m_Name: Total Acceleration
+  m_EditorClassIdentifier: 
+  playerStat: {fileID: 11400000, guid: 3ca470d8fe7f5914381b29377e46630f, type: 2}
+  upgradeStat: {fileID: 11400000, guid: 11a44d3fa9ebe684b86df837677cd506, type: 2}
+  powerUpStat: {fileID: 11400000, guid: adecd60cc8e17484587ba8132c8e94df, type: 2}

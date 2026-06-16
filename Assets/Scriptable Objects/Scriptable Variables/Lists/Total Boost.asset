@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2947f87cdd15c24d9b3b50716fc85ea, type: 3}
+  m_Name: Total Boost
+  m_EditorClassIdentifier: 
+  playerStat: {fileID: 11400000, guid: 586c55946bec3654b932980b6604c022, type: 2}
+  upgradeStat: {fileID: 11400000, guid: 758de50ac9b8928418a8bbdbe3626920, type: 2}
+  powerUpStat: {fileID: 11400000, guid: 96088d09963243e47a1842459d5adb36, type: 2}
+  selectedEmblem: {fileID: 11400000, guid: d3a6c56451f039c4082cba2bbf752936, type: 2}
+  relevantEmblems:
+  - {fileID: 11400000, guid: 9e528c759e948d14b97f7dbfebe1b872, type: 2}
+  - {fileID: 11400000, guid: 117fade1f4ae82646b31f210e6ccf4ef, type: 2}
+  - {fileID: 11400000, guid: d75086eeaef6f53458297a95bb443883, type: 2}
+  - {fileID: 11400000, guid: c4f73a4290e9d6a4c919d9afde5fbd47, type: 2}

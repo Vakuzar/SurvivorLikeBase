@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4acd9ac098b53646bf2d62ed0d6b381, type: 3}
+  m_Name: Second Boss
+  m_EditorClassIdentifier: Assembly-CSharp::Mission
+  isActive: 0
+  missionName: Second Boss
+  missionDescription: Eliminate the three bosses in the alloted time
+  timeLimit: 180
+  timeLeft: 180
+  icon: {fileID: -626178409, guid: 660fb3859d1bc6747971f8a7221ca155, type: 3}
+  useNegativePoints: 0
+  points: 0
+  pointsNeededToComplete: 3
+  missionActivateEvent: {fileID: 11400000, guid: 4992d4c03f8934d4a8afec87c4727d85, type: 2}
+  missionFailEvent: {fileID: 11400000, guid: 7f0217eb352614d4893d9f3f48eb5e3c, type: 2}

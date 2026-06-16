@@ -1,0 +1,404 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1135764017325542898
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2686384292163832455}
+  - component: {fileID: 5733956560304061569}
+  - component: {fileID: 4710211666024293710}
+  - component: {fileID: 7152020875974452730}
+  - component: {fileID: 4477008693021263538}
+  - component: {fileID: 2875787694995014155}
+  - component: {fileID: 941523599930143625}
+  - component: {fileID: 8588144211130358749}
+  - component: {fileID: 4559053462133845509}
+  - component: {fileID: 7793472805570651699}
+  m_Layer: 7
+  m_Name: Forth Boss
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2686384292163832455
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1135764017325542898}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 700, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1396532801910758638}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5733956560304061569
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1135764017325542898}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8fc553ae2e3ca2a46a2ed05440442e15, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FlyingBossStateMachine
+  patrolCenter: {x: 0, y: 420, z: 0}
+  maxRadius: 700
+  player: {fileID: 11400000, guid: 81fd942f41c83b14e970709374f53af6, type: 2}
+  baseSpeed: 70
+  detectionRadius: 210
+  retreatDistance: 35
+  raycastDistance: 56
+  avoidanceWeight: 2
+  obstacleLayer:
+    serializedVersion: 2
+    m_Bits: 64
+  acceleration: 70
+  rotationSpeed: 720
+  bossRadius: 2
+  emergencyBuffer: 0.2
+  hitDistance: 7.7
+--- !u!114 &4710211666024293710
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1135764017325542898}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1dd346553137d5c40b10ba3e93caa479, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  maxHealth: 350
+  currentHealth: 0
+  onDeath:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1135764017325542898}
+        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+        m_MethodName: SetActive
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 7152020875974452730}
+        m_TargetAssemblyTypeName: ManipulateIntVariable, Assembly-CSharp
+        m_MethodName: IncrementVariable
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 1
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 4477008693021263538}
+        m_TargetAssemblyTypeName: ExplotionDamage, Assembly-CSharp
+        m_MethodName: ApplyDamage
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 1
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 2875787694995014155}
+        m_TargetAssemblyTypeName: ManipulatFloatVariable, Assembly-CSharp
+        m_MethodName: IncrementVariable
+        m_Mode: 4
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 1
+          m_FloatArgument: 7
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 941523599930143625}
+        m_TargetAssemblyTypeName: MissionPointGiver, Assembly-CSharp
+        m_MethodName: GiveMissionPoints
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 1
+          m_FloatArgument: 7
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  isMarked: 0
+  markedEnemiesList: {fileID: 11400000, guid: 0ad7006cf8eb9a0409cff5e41d7ed1ab, type: 2}
+  isBurning: 0
+  burningEnemiesList: {fileID: 11400000, guid: e05a01cf38ee4b8458f277d86b880391, type: 2}
+  burningDamagePerSecond: {fileID: 11400000, guid: d1d59948bed6d49438919d8a022c1796, type: 2}
+  burnDuration: 10
+  isElectrified: 0
+  acceptElectricDamage: 1
+  electrifiedEnemiesList: {fileID: 11400000, guid: c9b0cb7e64c24d2dbd85ddae843fbf72, type: 2}
+  electricStunDurationPowerUp: {fileID: 11400000, guid: 8d2cf4f18c624791bf6e09b090d84dc3, type: 2}
+  electricStunSecondsPerValue: 1
+  isFrostbitten: 0
+  acceptFrostbiteDamage: 1
+  frostbittenEnemiesList: {fileID: 11400000, guid: b4bb8db602df4c2fa4c2f7a843e33a90, type: 2}
+  frostbiteSlowPercentagePowerUp: {fileID: 11400000, guid: b6f0b28e2ea44f1c9e2a7c7a8ab57f40, type: 2}
+  frostbiteDuration: 5
+  isRedlineActive: {fileID: 11400000, guid: 5f0031b55ea195746b8e34332b0be57a, type: 2}
+  isBoosting: {fileID: 11400000, guid: 8d7392a8ac87151409e2128433a54fb8, type: 2}
+  redlineMultiplier: {fileID: 11400000, guid: 698e2f3644e5ee04fa34d180182a8495, type: 2}
+  isScotchingScalesActive: {fileID: 11400000, guid: 34db86ee0740a83478e80cedabd9f13e, type: 2}
+  scotchingScalesDamage: {fileID: 11400000, guid: f9901277e32c3c64a8e46eae70d59da7, type: 2}
+  isCullingActive: {fileID: 11400000, guid: cec375e5c6fc06f4e8db125c883242e4, type: 2}
+  cullingThresholdPercentage: {fileID: 11400000, guid: 3c7049247dc28db42bbf097be3f2793d, type: 2}
+  visuals: {fileID: 8809938321851729242, guid: 5a0849deb15f94040bd8c31907b3e6bc, type: 3}
+  shakeDuration: 0.1
+  shakeStrengthMultiplier: 0.042
+  minDistance: 1
+  maxDistance: 350
+  experienceAddedOnDeath: 1
+  playerExperience: {fileID: 11400000, guid: 72d52e305aaf50c4b99bbd5cca88c5f4, type: 2}
+--- !u!114 &7152020875974452730
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1135764017325542898}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 648edf53de4a51a4389190a52d8233ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  intVariable: {fileID: 11400000, guid: de97ab0163f581e449488345ed81b472, type: 2}
+--- !u!114 &4477008693021263538
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1135764017325542898}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8808ae2df646c274e9f0088c1007ebed, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  explodingDamageActive: {fileID: 11400000, guid: f312ff29259e4b34c85844b09753861a, type: 2}
+  powerUpDamage: {fileID: 11400000, guid: f393b3897bb88684cb47de1b7576813c, type: 2}
+  damageRadius: 15
+  damageLayerMask:
+    serializedVersion: 2
+    m_Bits: 128
+--- !u!114 &2875787694995014155
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1135764017325542898}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2578cc43ef11b71478585bec4da233be, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  floatVariable: {fileID: 11400000, guid: 2356935e182bedf4ebe03e63d5670a01, type: 2}
+--- !u!114 &941523599930143625
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1135764017325542898}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73f9bfe75a4916b4d9c1b6e783659939, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MissionPointGiver
+  mission: {fileID: 11400000, guid: d33973d17026e614687c7771aa1f44fe, type: 2}
+  pointsToGive: 1
+--- !u!114 &8588144211130358749
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1135764017325542898}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db9371f233d7f9f4dbeb9c74295f182e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetLayerMask:
+    serializedVersion: 2
+    m_Bits: 8
+  attackDamage: 20
+  attackCooldown: 1
+  onHit:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 4710211666024293710}
+        m_TargetAssemblyTypeName: HealthComponent, Assembly-CSharp
+        m_MethodName: HitPlayer
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+--- !u!136 &4559053462133845509
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1135764017325542898}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 2.5
+  m_Height: 10
+  m_Direction: 2
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &7793472805570651699
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1135764017325542898}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9b7f41a45cf5b447a1d2ed440bf65b6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  spikePrefab: {fileID: 4585394126917424396, guid: 27c1e38a977727847a7e6befea91be88, type: 3}
+  amountOfSpikes: 70
+  target: {fileID: 11400000, guid: 81fd942f41c83b14e970709374f53af6, type: 2}
+  minActivationDistance: 210
+  shootInterval: 1.4
+  restAmount: 2.1
+  flightDuration: 2.1
+  spawnRotationOffset: {x: 90, y: 0, z: 0}
+  shootTimer: 0
+  restTimer: 0
+  flightTimer: 0
+  state: 0
+--- !u!1 &5851198932075462736
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1396532801910758638}
+  - component: {fileID: 7781853655497076164}
+  - component: {fileID: 8456312420273097790}
+  m_Layer: 7
+  m_Name: Capsule
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1396532801910758638
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5851198932075462736}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 5, y: 5, z: 5}
+  m_ConstrainProportionsScale: 1
+  m_Children: []
+  m_Father: {fileID: 2686384292163832455}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
+--- !u!33 &7781853655497076164
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5851198932075462736}
+  m_Mesh: {fileID: 10208, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &8456312420273097790
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5851198932075462736}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: fceb4554cbf5dd8439171b14836682dc, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}

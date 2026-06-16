@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4acd9ac098b53646bf2d62ed0d6b381, type: 3}
+  m_Name: Clear The Landing Zones
+  m_EditorClassIdentifier: Assembly-CSharp::Mission
+  missionName: Clear Landing Zones
+  missionDescription: Destroy the hives on the landing zones before the airships
+    arrive
+  timeLimit: 60
+  timeLeft: 15.566368
+  icon: {fileID: 21300000, guid: dcf5e16952b9af049aeea1f9118aa1e1, type: 3}
+  points: 0
+  pointsNeededToComplete: 6
+  missionActivateEvent: {fileID: 11400000, guid: d18ca3308e54b7a4ca6d52ffe4b63832, type: 2}
+  missionFailEvent: {fileID: 11400000, guid: f889dfa64919ed24f905c3e65983d654, type: 2}

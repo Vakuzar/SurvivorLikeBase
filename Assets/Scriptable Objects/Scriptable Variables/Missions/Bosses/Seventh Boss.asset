@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4acd9ac098b53646bf2d62ed0d6b381, type: 3}
+  m_Name: Seventh Boss
+  m_EditorClassIdentifier: Assembly-CSharp::Mission
+  isActive: 0
+  missionName: Seventh Boss
+  missionDescription: Eliminate the first boss in the alloted time
+  timeLimit: 180
+  timeLeft: 180
+  icon: {fileID: -626178409, guid: 660fb3859d1bc6747971f8a7221ca155, type: 3}
+  useNegativePoints: 0
+  points: 0
+  pointsNeededToComplete: 1
+  missionActivateEvent: {fileID: 11400000, guid: 4408b6a6219cbef4fa583c11ba1c5429, type: 2}
+  missionFailEvent: {fileID: 11400000, guid: 5499fcd96c8c2704fb2bd09867ff08be, type: 2}
